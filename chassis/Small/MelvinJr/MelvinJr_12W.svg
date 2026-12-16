@@ -8,7 +8,7 @@
    version="1.1"
    id="svg1"
    inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
-   sodipodi:docname="MelvinJr_LATEST-layout-2_0o.svg"
+   sodipodi:docname="MelvinJr_12W.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -24,13 +24,13 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="in"
-     inkscape:zoom="1.2300594"
-     inkscape:cx="2458.4178"
-     inkscape:cy="1776.3369"
+     inkscape:zoom="1.7395667"
+     inkscape:cx="2144.4996"
+     inkscape:cy="1903.3476"
      inkscape:window-width="1238"
      inkscape:window-height="859"
      inkscape:window-x="202"
-     inkscape:window-y="55"
+     inkscape:window-y="33"
      inkscape:window-maximized="0"
      inkscape:current-layer="layer1" />
   <defs
@@ -6595,50 +6595,6 @@
        fill="none"
        stroke="#000000"
        stroke-width="0.1"
-       id="g199"
-       transform="matrix(4.4555498,0,0,4.4491393,-2313.3074,-1498.3282)">
-      <polyline
-         points="667.657,437.332 667.645,437.894 "
-         id="polyline198" />
-      <polyline
-         points="668.118,437.341 668.106,437.903 "
-         id="polyline199" />
-    </g>
-    <g
-       clip-path="url(#clipId0)"
-       fill="#0000ff"
-       stroke="#0000ff"
-       stroke-width="0"
-       id="g200"
-       transform="matrix(4.4555498,0,0,4.4491393,-2313.3074,-1498.3282)">
-      <text
-         transform="matrix(0.511022,0.0306909,-0.0306909,0.511022,667.444,438.584)"
-         font-family="'Times New Roman', sans-serif"
-         font-size="1.47788px"
-         id="text199">.001</text>
-    </g>
-    <g
-       clip-path="url(#clipId0)"
-       fill="none"
-       stroke="#000000"
-       stroke-width="0.5"
-       id="g201"
-       transform="matrix(4.4555498,0,0,4.4491393,-2313.3074,-1498.3282)"
-       style="fill:none;stroke:#000000;stroke-width:0.114471;stroke-dasharray:none">
-      <polyline
-         points="667.584,437.651 665.768,433.148 "
-         id="polyline200"
-         style="fill:none;stroke:#000000;stroke-width:0.114471;stroke-dasharray:none" />
-      <polyline
-         points="668.113,437.651 671.58,439.83 "
-         id="polyline201"
-         style="fill:none;stroke:#000000;stroke-width:0.114471;stroke-dasharray:none" />
-    </g>
-    <g
-       clip-path="url(#clipId0)"
-       fill="none"
-       stroke="#000000"
-       stroke-width="0.1"
        id="g209"
        transform="matrix(4.4555498,0,0,4.4491393,-2313.3074,-1498.3282)">
       <polyline
@@ -7204,7 +7160,7 @@
        points="671.704,451.981 671.436,450.658 "
        id="polyline313"
        style="fill:none;stroke:#000000;stroke-width:0.114471;stroke-dasharray:none"
-       transform="matrix(1.802457,0,0,3.7737096,-532.05381,-1193.9776)" />
+       transform="matrix(0.98463973,3.4553456,-6.4716429,2.3044189,2942.329,-2851.4721)" />
     <g
        clip-path="url(#clipId0)"
        fill="none"
@@ -33622,14 +33578,13 @@
        id="g7535"
        transform="matrix(4.4555498,0,0,4.4491393,-2313.3074,-1498.3282)"
        style="fill:none;stroke:#0000ff;stroke-width:0.286177;stroke-dasharray:none">
-      <polyline
-         points="672.141,439.896 672.546,441.02 672.143,442.453 671.356,445.116 671.481,450.792 "
+      <path
          id="polyline7534"
-         style="fill:none;stroke:#0000ff;stroke-width:0.286177;stroke-dasharray:none" />
-      <polyline
-         points="671.547,439.752 671.464,438.657 670.485,438.291 668.951,437.021 667.221,433.181 "
+         d="m 670.90995,439.82348 -0.0295,1.84919 1.51348,13.19713 0.42673,0.32168"
+         sodipodi:nodetypes="cccc" />
+      <path
          id="polyline7535"
-         style="fill:none;stroke:#0000ff;stroke-width:0.286177;stroke-dasharray:none" />
+         d="m 671.547,439.752 -0.083,-1.095 -0.979,-0.366 -1.534,-1.27 -1.73,-3.84" />
     </g>
     <g
        clip-path="url(#clipId0)"
